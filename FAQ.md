@@ -103,6 +103,12 @@ Yes. The server and every player need the same version.
 
 ## Other
 
+**My controller powers nothing on a server with LG Extended Electricity.**
+That mod's "Mod sets generator range" option, on by default, cuts the game's generator range to 1 tile and leaves
+solar controllers out when it redraws the ranges. Since 2.10.1 the LOADS page says `POWER REACH 1 TILE`. A server admin
+fixes it: stop the server, set "Mod sets generator range" and "Mod sets generator vertical range" to off in LG Extended
+Electricity's sandbox settings, then start it again.
+
 **Does it work with other mods?**
 Yes. Error Magnifier, Water Pipes, LG Extended Electricity and Better Generator Info have extra support. See the
 [README](https://github.com/turret001/OffGrid#optional-mod-support).

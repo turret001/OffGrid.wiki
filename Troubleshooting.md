@@ -13,6 +13,7 @@ Most problems announce themselves on the monitor, the Info card or a note over y
 | Too far for one run of cable. | Longer than 12 tiles. | Chain through another array or bank, or move the parts closer. |
 | Switch it off first | A running controller can't be moved. | **Off-Grid › Switch off**, then pick it up or rotate it. |
 | Placed by somebody else | The owner lock on a server. | Ask the owner, their safehouse or an admin (see [Multiplayer](Multiplayer)). |
+| `POWER REACH 1 TILE` (LOADS page) | LG Extended Electricity's "Mod sets generator range" option cuts the game's generator range to 1 tile. | A server admin turns that option and "Mod sets generator vertical range" off with the server stopped. |
 
 ## When something's off
 
