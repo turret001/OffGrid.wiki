@@ -4,4 +4,5 @@
 * Area/Building Picker: Lets you choose the area you want the controller to power.
 * Backup Generator: Ability to connect generators to the controllers. When the connected batteries are about to run dry, generators will kick in to handle off-time.
 * Transformers / Player-built Grids: Placeable transformers or distribution equipment would extend controllers' power
-reach through a player-built electrical network. 
+reach through a player-built electrical network.  
+* Solar Lights: Streetlights / Light Poles with built-in solar panels and batteries. 
