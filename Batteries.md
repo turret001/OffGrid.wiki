@@ -32,9 +32,55 @@ controller protects them.
 
 ## Equalise
 
-A worn bank that is **full**, with **spare sun**, gets back about **2% health per hour**. Right-click the controller,
-**Off-Grid › Start an equalisation charge**. It stops by itself when recovered. The option only shows when a crate or
-Battery Bank has health to recover.
+Equalising is the only way to get lost battery health back. Everything else in the system takes it away.
+
+### Why a battery loses health
+
+Every time a lead-acid battery is discharged, a little lead sulphate is left behind on its plates. Normal charging
+clears most of it. What stays turns hard, and the battery holds less for good. Draining a bank past its damage floor
+speeds that up enormously, which is what the floor is there to prevent.
+
+### What an equalisation charge does
+
+It is a deliberate overcharge, held above the normal full voltage for hours. That breaks the hardened sulphate back
+down and stirs up acid that has settled to the bottom of the cell. Real off-grid systems do this every month or two as
+routine maintenance. Your controller does the same thing, on the same principle.
+
+### How to run one
+
+Right-click the controller, **Off-Grid › Start an equalisation charge**. The row only appears when there is something
+to fix, and the charge switches itself off when there is not, so it is not a setting to remember.
+
+Three things have to be true for it to make progress:
+
+- a rack that **can** be equalised, which means a crate or a Battery Bank, not a sealed cabinet
+- that rack **below full health**
+- **surplus sun**, meaning more than the bank and the house can use
+
+### It costs you nothing but sunshine
+
+An equalisation charge runs on power that was about to be wasted. When your bank is full and the panels are still
+making more, that extra normally goes nowhere. Equalising is somewhere for it to go.
+
+So in July, when a good array throws away kilowatt hours a day, recovery is free. In January there is no spare sun and
+nothing happens. It never takes power away from the house.
+
+### How long it takes
+
+About **2% health per hour** of genuine surplus. Recovering a badly worn bank from its floor back to full is roughly
+**37 hours of spare sun**, which is a summer project rather than a button. Watch the **EQUAL** lamp on the OG-1200,
+and the **EQ** figure on the STATUS page for what today's charge has put back.
+
+It brings every eligible rack on the system all the way to full, not just the worst one.
+
+### Why sealed cabinets cannot
+
+Overcharging splits water into hydrogen and oxygen. A crate or a Battery Bank vents that off harmlessly. A sealed
+cabinet cannot vent, so the same charge would build pressure, blow its safety valves and dry the cells out for good.
+Off-Grid refuses rather than offering you a way to destroy the best rack in the game.
+
+That is the real trade in the top grade. A sealed cabinet keeps 94% of what you put in and runs down to 8%, but when
+it finally wears, it stays worn. A Battery Bank is less efficient and nurses back.
 
 ## Cold
 
