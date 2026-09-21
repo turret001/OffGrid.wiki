@@ -27,7 +27,7 @@ controller protects them.
 | Damage floor | 30% | 15% | 8% |
 | Wear per hour below the floor | 2.2% | 1.0% | 0.35% |
 | Round trip (energy kept) | 72% | 86% | 94% |
-| Capacity left at -10 C | 42% | 55% | 74% |
+| Capacity left at -10 C, outdoors | 42% | 55% | 74% |
 | Can be equalised | yes | yes | no |
 
 ## Equalise
@@ -82,10 +82,30 @@ Off-Grid refuses rather than offering you a way to destroy the best rack in the 
 That is the real trade in the top grade. A sealed cabinet keeps 94% of what you put in and runs down to 8%, but when
 it finally wears, it stays worn. A Battery Bank is less efficient and nurses back.
 
-## Cold
+## Cold, and where you keep the bank
 
-A cold bank takes less charge. Its Info card shows an amber *Takes charge up to* line. In winter, the same batteries
-carry you for fewer hours.
+A cold battery holds less. Not permanently, and it is not damage: warm it back up and the capacity comes back. The
+Info card shows an amber *Takes charge up to* line whenever the cold is costing you something.
+
+Since **2.11.1** the mod uses the air where the rack actually stands, not the weather outside, so where you put a bank
+matters.
+
+| Where the rack is | At -10 C outside, a Battery Bank holds |
+| --- | --- |
+| Out in the weather | about 55% of its rating |
+| In any room | about 80% |
+| Beside a lit fire | more again |
+
+Above **15 C** there is no penalty at all, so none of this matters in summer. Below that the gap widens the colder it
+gets, which is exactly when you need the capacity.
+
+Two things worth knowing:
+
+- Cold limits what the bank will **take in**, not what is already in it. A cold night does not drain a full bank.
+- The **damage floor** is unaffected. It is a share of the bank's normal rating, so it does not move around with the
+  weather and the controller will not flap on and off as the temperature drifts.
+
+So the short version: put the bank indoors. A shed counts. A room with a fire in it counts for more.
 
 ## Breaker trip
 

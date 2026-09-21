@@ -22,6 +22,7 @@ Most problems announce themselves on the monitor, the Info card or a note over y
 | The panels make little | Clouds, winter, dust, snow, damage or a poor facing. | Read the array's **Info** card. Clean, sweep, repair, and face it south. |
 | An appliance gets no power | The controller is off or starting up, or the appliance is more than 20 tiles away. | Switch it on and check **System monitor › LOADS**. |
 | No Off-Grid menu | You are in a safehouse you don't belong to. | Ask one of its members. |
+| The bank holds less in winter | Cold. A rack out in the weather loses most, a rack in a room much less. | Move the bank indoors. Above 15 C there is no penalty at all. |
 | No equalise option | It only shows when a crate or Battery Bank has lost health. | Nothing. Sealed cabinets never need it. |
 | `OffGrid: INCOMPLETE` in console.txt | Another mod is blocking Off-Grid's tiles or items. | Report it with that line and your mod list. |
 
