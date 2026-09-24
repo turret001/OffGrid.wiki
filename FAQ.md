@@ -103,11 +103,16 @@ Yes. The server and every player need the same version.
 
 ## Other
 
-**My controller powers nothing on a server with LG Extended Electricity.**
+**My controller powers almost nothing with LG Extended Electricity.**
 That mod's "Mod sets generator range" option, on by default, cuts the game's generator range to 1 tile and leaves
-solar controllers out when it redraws the ranges. Since 2.10.1 the LOADS page says `POWER REACH 1 TILE`. A server admin
-fixes it: stop the server, set "Mod sets generator range" and "Mod sets generator vertical range" to off in LG Extended
-Electricity's sandbox settings, then start it again.
+solar controllers out when it redraws the ranges. The LOADS page then says `POWER REACH LIMITED`. Turn off "Mod sets
+generator range" and "Mod sets generator vertical range" in LG Extended Electricity's sandbox settings, then restart the
+server or reload your singleplayer save. Changing the options alone is not enough.
+
+**Where is "Wire up the building"?**
+That option belongs to LG Extended Electricity and only shows on petrol generators. Off-Grid tells that mod to leave the
+solar controller alone, because it would otherwise treat the controller as a petrol generator. The controller doesn't need
+it: once it's on, it powers everything within 20 tiles, like a normal generator.
 
 **Does it work with other mods?**
 Yes. Error Magnifier, Water Pipes, LG Extended Electricity and Better Generator Info have extra support. See the
