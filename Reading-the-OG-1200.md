@@ -26,6 +26,7 @@ right now.
 
 - **STATUS**: what the panels make, what the house uses, battery charge, and where the power flows.
 - **LOADS**: every appliance in reach. `[#]` is drawing now, `[ ]` is plugged in but off. Fridges always run.
+  With transformers in the system, a **TRANSFORMERS** row shows what they draw.
 - **BATT**: state of charge, the damage floor, and each battery's condition.
 - **DAY**: what the panels actually delivered today, hour by hour since midnight.
 
@@ -33,8 +34,8 @@ right now.
 
 | Screen | Means |
 | --- | --- |
-| `GENERATING` | The panels cover the house, and any spare charges the batteries. |
-| `ON BATTERY` | The house runs from the batteries: night, or not enough sun. |
+| `GENERATING` | The panels are making power. Spare power charges the batteries; if the house uses more, the batteries make up the rest. |
+| `ON BATTERY` | The panels make nothing (night, buried in snow, or under a roof), so the house runs from the batteries. |
 | `STARTING UP` | The controller is booting. Power follows in a few minutes. |
 | `LOW BATT`, `LOAD SHED BACK AT N%` | The batteries reached their floor, so the house is cut off to protect them. Power comes back by itself at N%. |
 

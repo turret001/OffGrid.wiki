@@ -10,17 +10,22 @@ Most problems announce themselves on the monitor, the Info card or a note over y
 | `BREAKER TRIP` | It tripped on a version before 2.10.0. | **Off-Grid › Reset the breaker**, once. It won't trip again. |
 | Not wired to anything. Makes nothing. | No cable joins it to the system. | **Run cable from here**, then **Connect** on the controller or on a part already wired in. |
 | Sky: under a roof | The array can't see the sky. | Move it outdoors. |
-| Too far for one run of cable. | Longer than 12 tiles. | Chain through another array or bank, or move the parts closer. |
+| Too far for one run of cable. | Longer than 12 tiles, or 30 to or from a transformer. | Chain through another part, or move the parts closer. |
 | Switch it off first | A running controller can't be moved. | **Off-Grid › Switch off**, then pick it up or rotate it. |
-| Placed by somebody else | The owner lock on a server. | Ask the owner, their safehouse or an admin (see [Multiplayer](Multiplayer)). |
-| `POWER REACH LIMITED` (LOADS page) | LG Extended Electricity's "Mod sets generator range" option cuts the game's generator range to 1 tile. | Turn that option and "Mod sets generator vertical range" off in its sandbox settings, then restart the server or reload your singleplayer save. |
+| Placed by somebody else | The owner lock on a server. | Ask the owner, a member of the safehouse it stands in, or an admin (see [Multiplayer](Multiplayer)). |
+| Connect this transformer to the controller first. | No cable joins it to the controller, or the controller is so far away (about 70 tiles or more) that the game has unloaded it. | No cable: **Run cable from here**, then **Connect** on the controller or on a transformer already wired in. Too far: wire it from within 70 tiles of the controller and 20 of the transformer. In singleplayer that only works up to about 90 tiles from the controller; on a server, have someone stand near the controller. |
+| No building in reach. | No building has a room within 20 tiles of the part, and the part does not stand in a structure you built. | Move the part closer, or pick a structure you built with **Choose buildings...**. |
+| Not a closed building with a roof. | A structure you built has a gap in its walls, or less than half of it is roofed. | Close it and roof it, then pick it again. |
+| Another system already powers that building. | A different controller's system has wired it. | Unwire it from that system first. |
+| This part already wires all it can. | One part wires up to 8 buildings. | Wire the rest from a transformer. |
+| `POWER REACH LIMITED` (LOADS page, while it lists nothing; Info shows Power reach in red) | LG Extended Electricity's "Mod sets generator range" option cuts the game's power range to 1 tile, for the controller and every transformer. | Turn that option and "Mod sets generator vertical range" off in its sandbox settings, then restart the server or reload your singleplayer save. |
 
 ## When something's off
 
 | Problem | Why | Do this |
 | --- | --- | --- |
 | The panels make little | Clouds, winter, dust, snow, damage or a poor facing. | Read the array's **Info** card. Clean, sweep, repair, and face it south. |
-| An appliance gets no power | The controller is off or starting up, or the appliance is more than 20 tiles away. | Switch it on and check **System monitor › LOADS**. |
+| An appliance gets no power | The controller is off or starting up, or the appliance is past its 20 tiles in a building that is not wired. | Switch it on, wire up the building (see [Power whole buildings](Power-whole-buildings)), and check **System monitor › LOADS**. |
 | No Off-Grid menu | You are in a safehouse you don't belong to. | Ask one of its members. |
 | The bank holds less in winter | Cold. A rack out in the weather loses most, a rack in a room much less. | Move the bank indoors. Above 15 C there is no penalty at all. |
 | No equalise option | It only shows when a crate or Battery Bank has lost health. | Nothing. Sealed cabinets never need it. |

@@ -12,5 +12,7 @@
 8. [The almanac](The-almanac)
 9. [Multiplayer](Multiplayer)
 10. [Troubleshooting and bug reports](Troubleshooting)
+11. [Power whole buildings](Power-whole-buildings)
+12. [Solar lamps](Solar-lamps)
 
 **[FAQ](FAQ)**

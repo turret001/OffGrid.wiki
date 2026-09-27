@@ -15,14 +15,15 @@ warmer than one in the yard. It makes no difference in summer and a large one in
 ## 2. Fit car batteries
 
 Right-click the Battery Bank, **Off-Grid › Batteries**, and drag car batteries from your inventory into the bays. Each
-bay holds one battery, and each battery keeps its own condition and charge. A Battery Bank has 6 bays, an Improvised
+bay holds one battery. Each battery keeps its own condition, but the batteries in a rack share one charge, so a battery you
+take out leaves at the rack's charge. A Battery Bank has 6 bays, an Improvised
 Battery Crate 3, and a Sealed Battery Cabinet 8.
 
 ## 3. Run the cables
 
 Right-click a Solar Array, **Off-Grid › Run cable from here**, then right-click the controller, **Off-Grid › Connect
 Solar Array**. Do the same for the Battery Bank. Arrays can chain to arrays and banks to banks; every chain ends at
-the controller. One cable run reaches up to 12 tiles (Sandbox: Link radius).
+the controller. One cable run reaches up to 12 tiles (Sandbox › Off-Grid › Link radius (tiles)).
 
 ## 4. Switch it on
 
@@ -30,5 +31,8 @@ Right-click the controller, **Off-Grid › Switch on**. It shows STARTING UP for
 within 20 tiles run. Watch it all on **Off-Grid › System monitor**.
 
 A running controller can't be picked up or rotated: switch it off first.
+
+To power every room and floor of the house, or a building further away, see
+[Power whole buildings](Power-whole-buildings).
 
 [Back to the guide list](Home)

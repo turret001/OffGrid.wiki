@@ -1,7 +1,8 @@
 # Off-Grid: Solar Power
 
 Solar power for Project Zomboid Build 42: panels, battery racks and a charge controller that powers everything around
-it, quietly. Get it on the [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3789425624).
+it, quietly. Wire up whole buildings, carry power across town with transformers, and light your paths with solar
+lamps. Get it on the [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3789425624).
 
 ## Field guides
 
@@ -15,6 +16,8 @@ it, quietly. Get it on the [Steam Workshop](https://steamcommunity.com/sharedfil
 8. [The almanac](The-almanac)
 9. [Multiplayer](Multiplayer)
 10. [Troubleshooting and bug reports](Troubleshooting)
+11. [Power whole buildings: wiring, the Building Picker, transformers](Power-whole-buildings)
+12. [Solar lamps](Solar-lamps)
 
 ## FAQ
 
@@ -28,4 +31,6 @@ controller, why a part can't be picked up, and more. Read the [FAQ](FAQ).
   in-game hour.
 - **The monitor says BREAKER TRIP.** That controller tripped before version 2.10.0. Right-click it, Off-Grid, Reset
   the breaker, once. It won't trip again.
+- **Only part of the house has power.** Right-click the controller, **Off-Grid › Wire up the building**, and every
+  room on every floor gets power. See [Power whole buildings](Power-whole-buildings).
 - **Reporting a bug:** see [Troubleshooting](Troubleshooting#reporting-a-bug).
