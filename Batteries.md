@@ -15,7 +15,8 @@ controller protects them.
 
 1. The batteries run the house until they reach the **floor**.
 2. The controller **cuts the house off** that same minute. The screen says `LOW BATT` and `LOAD SHED BACK AT N%`.
-   Batteries sitting at the floor do not wear.
+   Batteries sitting at the floor do not wear. A [backup generator](Backup-generators) on Auto starts before that
+   happens, at START AT.
 3. When the sun is back, the batteries charge. Power returns **by itself** once they can run what is switched on for
    about half an in-game hour: never below the minimum above, at most 95%.
 4. **Switching appliances off** while the house is dark lowers N, so power comes back sooner.

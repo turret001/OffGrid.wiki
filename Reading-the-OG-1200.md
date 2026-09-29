@@ -7,8 +7,9 @@ right now.
 
 1. **Lamps**: what the machine is doing at a glance.
 2. **Screen**: live readings for the page you picked.
-3. **Page keys**: STATUS, LOADS, BATT, DAY.
-4. **Main isolator**: switches the controller on and off.
+3. **Page keys**: STATUS, LOADS, BATT, DAY, GEN.
+4. **Main isolator**: switches the controller on and off. On a server it follows **Who may pick up solar parts**: for
+   anyone else it is faint, and turning it says why (see [Multiplayer](Multiplayer)).
 5. **Breaker trip**: only lights on controllers tripped before 2.10.0.
 
 ## The lamps
@@ -29,6 +30,8 @@ right now.
   With transformers in the system, a **TRANSFORMERS** row shows what they draw.
 - **BATT**: state of charge, the damage floor, and each battery's condition.
 - **DAY**: what the panels actually delivered today, hour by hour since midnight.
+- **GEN**: your backup generators: the Auto switch, the level buttons, and each generator with its AUTO and ON/OFF
+  switches. With none connected it says how to connect one. See [Backup generators](Backup-generators).
 
 ## What the screen says
 
@@ -38,5 +41,6 @@ right now.
 | `ON BATTERY` | The panels make nothing (night, buried in snow, or under a roof), so the house runs from the batteries. |
 | `STARTING UP` | The controller is booting. Power follows in a few minutes. |
 | `LOW BATT`, `LOAD SHED BACK AT N%` | The batteries reached their floor, so the house is cut off to protect them. Power comes back by itself at N%. |
+| `GEN RUNNING` | A backup generator is running. See [Backup generators](Backup-generators). |
 
 [Back to the guide list](Home)

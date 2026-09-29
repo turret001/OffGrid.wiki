@@ -2,7 +2,8 @@
 
 Solar power for Project Zomboid Build 42: panels, battery racks and a charge controller that powers everything around
 it, quietly. Wire up whole buildings, carry power across town with transformers, and light your paths with solar
-lamps. Get it on the [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3789425624).
+lamps. Convert a generator into a backup that the controller starts when the batteries run low. Get it on the
+[Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3789425624).
 
 ## Field guides
 
@@ -18,6 +19,7 @@ lamps. Get it on the [Steam Workshop](https://steamcommunity.com/sharedfiles/fil
 10. [Troubleshooting and bug reports](Troubleshooting)
 11. [Power whole buildings: wiring, the Building Picker, transformers](Power-whole-buildings)
 12. [Solar lamps](Solar-lamps)
+13. [Backup generators: Auto, the GEN page, fuel](Backup-generators)
 
 ## FAQ
 
@@ -33,4 +35,7 @@ controller, why a part can't be picked up, and more. Read the [FAQ](FAQ).
   the breaker, once. It won't trip again.
 - **Only part of the house has power.** Right-click the controller, **Off-Grid › Wire up the building**, and every
   room on every floor gets power. See [Power whole buildings](Power-whole-buildings).
+- **A backup generator won't start.** Open **System monitor › GEN**. Auto runs it only while both AUTO switches are
+  on, from when the batteries fall to START AT. The word beside it says what else is wrong (NO FUEL, INDOORS, FAULT).
+  See [Backup generators](Backup-generators).
 - **Reporting a bug:** see [Troubleshooting](Troubleshooting#reporting-a-bug).

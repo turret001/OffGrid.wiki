@@ -30,7 +30,8 @@ game's dusk the sky stays bright for a while, but the panels are already done.
 A sandbox option, off by default: **Sandbox › Off-Grid › Realistic Mode (1993 panels)**. Panels make what panels made
 in 1993: three modules of about 50 W to a frame, so a standard frame gives about **140 W** in full sun instead of about
 570 W. Makeshift frames make about half that, premium frames a little more. Everything that shows panels, and the
-almanac, follows the setting at once. On a server an admin can switch it mid-game; in singleplayer it is set when
+almanac, follows the setting at once. It also makes [backup generators](Backup-generators) burn what a real
+gasoline generator burns. On a server an admin can switch it mid-game; in singleplayer it is set when
 you create the world. Figures by Alwar, from the Suggestions
 board. See [Grades compared](Grades-compared) for every grade.
 

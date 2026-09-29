@@ -74,8 +74,8 @@ battery radios do not glow: they never draw on the system.
 
 - **Power spills up to 7 tiles past a wired building's walls.** The game powers ground in 8 by 8 tile blocks, so a yard
   or part of a neighbour's house in the same block gets power too. Anything running there is billed.
-- **Anyone in reach** can wire or unwire a part's buildings, from about 20 tiles away, without walking over. Like its
-  switch and cables, that isn't locked to whoever placed the part. Picking parts up is still locked (see
+- **Wiring buildings works from about 20 tiles away,** without walking over. On a server, wiring up, choosing and
+  unwiring a part's buildings follow **Who may pick up solar parts**, like its switch and cables (see
   [Multiplayer](Multiplayer)).
 - **With LG Extended Electricity's "Mod sets generator range" on,** the game's power range is 1 tile. The controller
   and each transformer light only the tiles next to them, and **Wire up the building** only finds a building the part

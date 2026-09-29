@@ -33,6 +33,7 @@ within 20 tiles run. Watch it all on **Off-Grid › System monitor**.
 A running controller can't be picked up or rotated: switch it off first.
 
 To power every room and floor of the house, or a building further away, see
-[Power whole buildings](Power-whole-buildings).
+[Power whole buildings](Power-whole-buildings). To keep the house lit through a dark week, add a
+[backup generator](Backup-generators).
 
 [Back to the guide list](Home)

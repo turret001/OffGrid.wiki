@@ -23,7 +23,8 @@ other survivors left behind.
 
 A Charge Controller is built from a **car battery charger**; an MPPT controller from a **Charge Controller**. Metal
 grades need a **welding torch** and a **welder mask**. A **Transformer** takes Electrical 5 and Welding 2 (see
-[Power whole buildings](Power-whole-buildings)). The **solar lamps** need no book (see [Solar lamps](Solar-lamps)).
+[Power whole buildings](Power-whole-buildings)). The **solar lamps** need no book (see [Solar lamps](Solar-lamps));
+neither does a [backup generator](Backup-generators), converted from the game's own generator.
 
 ## Where to look
 

@@ -3,7 +3,8 @@ Short answers. Each one links to the guide with the details.
 ## Getting started
 
 **Do I need a skill to use it?**
-No. Placing, wiring and running a rig need no skill. Skills only matter for building parts.
+No. Placing, wiring and running a rig need no skill. Skills only matter for building parts, and for converting or
+repairing a backup generator.
 
 **Where do I get parts?**
 Find them or build them. Hardware, electronics and car supply stores have boxed parts; garages, sheds, farm storage
@@ -12,7 +13,8 @@ keeps spare panels and battery racks. See [Finding parts](Finding-parts).
 
 **How do I learn the recipes?**
 Read the **Photovoltaic Systems Handbook** (10 recipes) or **Advanced Photovoltaics and MPPT** (5 recipes). Levelling
-Electrical never teaches them. The solar lamps need no book.
+Electrical never teaches them. The solar lamps need no book, and neither does a backup generator: converting one takes
+Electrical 3 or Magazine: How to Use Generators.
 
 **What do I need to build a Charge Controller?**
 The handbook, Electrical 3, a car battery charger, 6 scrap electronics, 3 electrical wire, 1 steel sheet, 4 screws, a
@@ -38,13 +40,14 @@ No. Arrays can chain to arrays and banks to banks. Every chain has to end at the
 **How long can a cable be?**
 12 tiles per run between panels, batteries and the controller (Sandbox › Off-Grid › Link radius (tiles)), and 30 to or
 from a transformer (Transformer line length). Past that you see "Too far for one run of cable." Chain through another
-array, bank or transformer.
+array, bank or transformer. A backup generator's cable runs straight to the controller, up to the same 12 tiles.
 
 **How do I remove a cable?**
 Right-click a wired part, **Off-Grid › Cut a cable**, and pick the link.
 
 **Can the controller and batteries go indoors?**
-Yes. Only arrays need open sky, and the controller makes no fumes.
+Yes. Only arrays need open sky, and the controller makes no fumes. A backup generator is different: it only runs
+outdoors.
 
 **How far does the power reach?**
 Everything within 20 tiles of a running controller, the same as a generator, plus every building you wire up.
@@ -115,13 +118,19 @@ Yes: Sandbox › Off-Grid › **Houses with a solar rig (one in)**, default 15, 
 
 **Why can't I pick up a panel?**
 "Placed by somebody else" means the server uses the owner lock: only the owner, members of the safehouse the part
-stands in, admins and moderators can. "Switch it off first" means it is a running controller. See [Multiplayer](Multiplayer).
+stands in, admins and moderators can. "Switch it off first" means it is a running controller. A running backup
+generator says "Stop it first." See [Multiplayer](Multiplayer).
+
+**Why can't I switch on someone's controller or cut its cable?**
+A part's controls follow the same setting as picking it up. "Placed by somebody else" means only the owner, members
+of the safehouse it stands in, admins and moderators can. Its monitor, cleaning and repairing stay open to anyone.
+See [Multiplayer](Multiplayer).
 
 **I made a new character. Are my parts still mine?**
 Yes. Ownership follows your account, not your character.
 
 **How do I let everyone take parts?**
-Sandbox › Off-Grid › Who may pick up solar parts › Anyone.
+Sandbox › Off-Grid › Who may pick up solar parts › Anyone. That lets anyone use their controls too.
 
 **Does the server need the mod too?**
 Yes. The server and every player need the same version.
@@ -141,9 +150,18 @@ Right-click the controller, **Off-Grid › Wire up the building** (since 2.12.0)
 something; after that, **Unwire the buildings** takes its place. **Choose buildings...** is always there. See
 [Power whole buildings](Power-whole-buildings).
 
+**Can I use a generator with Off-Grid?**
+Yes: convert it into a backup generator. It then only feeds its controller, which starts it when the batteries run low.
+See [Backup generators](Backup-generators).
+
+**Why is "Convert to Off-Grid backup" greyed out?**
+Hover over it: the tooltip says what is in the way. Turn the generator off, disconnect it or move it outside. Converting
+also needs Electrical 3 or Magazine: How to Use Generators, and a screwdriver.
+
 **Does it work with other mods?**
 Yes. Error Magnifier, Water Pipes and LG Extended Electricity have extra support. Better Generator Info needs none: the
-controller is a real generator, so its overlay can include a running one. See the
+controller is a real generator, so its overlay can include a running one. A backup generator is not a generator to
+other mods: their generator features and overlays do not see it. See the
 [README](https://github.com/turret001/OffGrid#optional-mod-support).
 
 **How do I report a bug?**

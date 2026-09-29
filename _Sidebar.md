@@ -14,5 +14,6 @@
 10. [Troubleshooting and bug reports](Troubleshooting)
 11. [Power whole buildings](Power-whole-buildings)
 12. [Solar lamps](Solar-lamps)
+13. [Backup generators](Backup-generators)
 
 **[FAQ](FAQ)**
