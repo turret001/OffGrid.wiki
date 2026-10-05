@@ -37,6 +37,10 @@ house, the shed, and the neighbours' house too.
 Every home fridge has a freezer compartment, so it counts as a fridge-freezer. Only cooled shop shelves are plain
 fridges.
 
+A room's ceiling light counts once, even if the room has two switches. A lamp counts on its own.
+
+To switch every light off at once, press **LIGHTS OFF** on the monitor's LOADS page.
+
 ## Sizing for one night
 
 - One home fridge for 10 hours: **2.0 kWh**

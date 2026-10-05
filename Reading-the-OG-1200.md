@@ -28,6 +28,8 @@ right now.
 - **STATUS**: what the panels make, what the house uses, battery charge, and where the power flows.
 - **LOADS**: every appliance in reach. `[#]` is drawing now, `[ ]` is plugged in but off. Fridges always run.
   With transformers in the system, a **TRANSFORMERS** row shows what they draw.
+  **LIGHTS OFF** (top right) switches off every light your batteries pay for. You walk to the controller first,
+  and a note tells you how many lights went off.
 - **BATT**: state of charge, the damage floor, and each battery's condition.
 - **DAY**: what the panels actually delivered today, hour by hour since midnight.
 - **GEN**: your backup generators: the Auto switch, the level buttons, and each generator with its AUTO and ON/OFF

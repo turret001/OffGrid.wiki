@@ -21,7 +21,8 @@ The handbook, Electrical 3, a car battery charger, 6 scrap electronics, 3 electr
 screwdriver and pliers.
 
 **Can I add it to a running save?**
-Yes. Places you already explored keep what they had; new areas get parts, yard rigs and barn stock.
+Yes. Yard rigs and barn stock also turn up in places you already explored, the next time someone goes near.
+Player bases are skipped. Loot in containers only appears in places nobody has been near yet.
 
 ## Wiring
 
@@ -112,7 +113,7 @@ No. Each one has its own panel and battery, and never draws on a system. See [So
 
 **Can I make yard rigs rarer or more common?**
 Yes: Sandbox › Off-Grid › **Houses with a solar rig (one in)**, default 15, and **Storage barns with spare solar gear
-(one in)**, default 2. 0 turns either off. They apply to ground explored after the change.
+(one in)**, default 2. 0 turns either off. A change only affects houses and barns the mod hasn't checked yet.
 
 ## Multiplayer
 

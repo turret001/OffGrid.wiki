@@ -15,8 +15,8 @@ or use its controls.
 
 **Locked:** picking a part up, rotating it (the owner stays the same), taking batteries out of a rack (setting 3
 only), and its controls: switching a controller on or off (the menu and the monitor's main isolator), resetting its
-breaker, an equalisation charge, running or cutting a cable (the setting has to let you use both ends), and wiring
-up, choosing and unwiring buildings. The controls need no screwdriver for the part's own people, and a running part
+breaker, an equalisation charge, running or cutting a cable (the setting has to let you use both ends), wiring up,
+choosing and unwiring buildings, and the monitor's LIGHTS OFF. The controls need no screwdriver for the part's own people, and a running part
 makes no difference to them; with setting 2 anyone else carrying a screwdriver may use them too. For anyone else the
 rows stay on the menu, greyed with the reason.
 

@@ -67,7 +67,8 @@ Every light and appliance in reach glows, on every floor:
 
 Until the town's power goes off, everything the grid runs glows white. A structure you built, a derelict house and
 open ground away from buildings are never on the grid: what is switched on there glows green and draws on the
-batteries from the start. A light left on in a dark room is easy to find. Solar lamps and
+batteries from the start. A light left on in a dark room is easy to find, and **LIGHTS OFF** on the monitor's
+LOADS page switches them all off at once. Solar lamps and
 battery radios do not glow: they never draw on the system.
 
 ## Good to know

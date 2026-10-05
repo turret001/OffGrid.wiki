@@ -64,6 +64,8 @@ A worn panel makes less until you repair it. A worn rack or controller works lik
 - **Repair the frame:** scrap electronics, screws and a screwdriver give a panel (array or roof panel) +30 condition
   each time. Racks and controllers need no repair.
 - **Strip it:** parts you don't want can be stripped for materials in the crafting menu, with a screwdriver.
-- **New areas only:** loot, yard rigs and barn stock appear where the map loads for the first time.
+- **Explored places:** yard rigs and barn stock also turn up in places you explored before adding Off-Grid, and in
+  ground a server wipe resets. Player bases are skipped. Loot in containers only appears in places nobody has
+  been near yet.
 
 [Back to the guide list](Home)
