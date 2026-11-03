@@ -41,6 +41,7 @@ Most problems announce themselves on the monitor, the Info card or a note over y
 | The bank holds less in winter | Cold. A rack out in the weather loses most, a rack in a room much less. | Move the bank indoors. Above 15 C there is no penalty at all. |
 | A backup generator never starts | It is not cabled to the controller, its AUTO or the controller's AUTO is off, the batteries are above START AT, or GEN shows NO FUEL, INDOORS, FAULT or OFF BY SERVER. | Open **System monitor › GEN** (see [Backup generators](Backup-generators)). |
 | No equalise option | It only shows when a crate or Battery Bank has lost health. | Nothing. Sealed cabinets never need it. |
+| EQUAL is lit but the EQ figure does not grow | Nothing is paying for it: no spare sun, and no backup generator running. | Wait for a sunny day with the bank full, or run a backup generator (see [Batteries](Batteries#what-pays-for-it)). |
 | `OffGrid: INCOMPLETE` in console.txt | Another mod is blocking Off-Grid's tiles or items. | Report it with that line and your mod list. |
 
 ## Reporting a bug

@@ -31,10 +31,11 @@ Generator (...)**. A controller takes up to four. The cable goes straight to the
 | Old | 3,000 W |
 | Lectromax | 4,000 W |
 | Premium Technologies | 5,000 W |
+| Onan 12.5JC (from the Onan 12.5JC GenSet mod, see [below](#the-onan-125jc)) | 12,500 W |
 
-What is switched on is served first; anything left charges the batteries. While the generators and the sun cover what
-is switched on, the house has power even with empty batteries. With the controller switched off, a running generator
-still charges them.
+What is switched on is served first. An [equalisation charge](Batteries#equalise), while one runs, comes next, and
+anything left charges the batteries. While the generators and the sun cover what is switched on, the house has power
+even with empty batteries. With the controller switched off, a running generator still charges them.
 
 ![Converting a generator and cabling it to a controller](https://raw.githubusercontent.com/turret001/OffGrid/main/images/13-backup-setup.gif)
 
@@ -140,6 +141,20 @@ connected barrel's hose is left on the ground.
 
 It keeps running while nobody is near. When you come back the controller settles what happened, for up to 72 hours,
 as it does for the sun.
+
+## The Onan 12.5JC
+
+The Onan 12.5JC from the Onan 12.5JC GenSet mod can be a backup too. Convert it and cable it like any other generator.
+It stays the Onan mod's generator, with both halves, its own tanks, its own menus and its own sounds.
+
+- **It gives 12,500 W.**
+- **Fill it from its own Generator menu,** with gasoline, lighter or barbecue fluid, or a propane tank, also while it
+  runs. Off-Grid's Refuel and Connect fuel barrel are greyed for it. It burns the propane tank first, then the belly
+  tank.
+- **Fuel:** outside Realistic Mode it burns 80% of what a normal generator burns, the Onan mod's own setting.
+- **While it is a backup,** its own Plug in, Turn on and Take are greyed. Convert it back to a normal generator first.
+  Off-Grid's Pick up is not offered for it.
+- **Removing Off-Grid from a save** leaves it a normal Onan, switched off.
 
 ## Multiplayer
 

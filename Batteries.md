@@ -56,21 +56,26 @@ Three things have to be true for it to make progress:
 
 - a rack that **can** be equalised, which means a crate or a Battery Bank, not a sealed cabinet
 - that rack **below full health**
-- **surplus sun**, meaning more than the bank and the house can use
+- something to pay for it: **spare sun**, meaning more than the bank and the house can use, or a **running backup
+  generator**
 
-### It costs you nothing but sunshine
+### What pays for it
 
-An equalisation charge runs on power that was about to be wasted. When your bank is full and the panels are still
-making more, that extra normally goes nowhere. Equalising is somewhere for it to go.
+Spare sun pays first. When your bank is full and the panels are still making more, that extra normally goes nowhere.
+Equalising is somewhere for it to go, so in July, when a good array throws away kilowatt hours a day, recovery is free.
 
-So in July, when a good array throws away kilowatt hours a day, recovery is free. In January there is no spare sun and
-nothing happens. It never takes power away from the house.
+A running [backup generator](Backup-generators) pays the rest, whether Auto started it or you did. It burns fuel as
+charging does, about 350 W for a Battery Bank with six batteries. It pays for the charge before it charges the
+batteries, so recovery keeps going while it refills a drained bank. Equalising never starts a generator by itself.
+
+In January with no generator running there is no spare power and nothing happens. It never takes power away from the
+house.
 
 ### How long it takes
 
-About **2% health per hour** of genuine surplus. Recovering a badly worn bank from its floor back to full is roughly
-**37 hours of spare sun**, which is a summer project rather than a button. Watch the **EQUAL** lamp on the OG-1200,
-and the **EQ** figure on the STATUS page for what today's charge has put back.
+About **2% health per hour** while something pays for it. Recovering a badly worn bank from its floor back to full is
+roughly **37 hours** of spare sun or generator time, which is a project rather than a button. Watch the **EQUAL** lamp
+on the OG-1200, and the **EQ** figure on the STATUS page for what today's charge has put back.
 
 It brings every eligible rack on the system all the way to full, not just the worst one.
 

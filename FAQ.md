@@ -86,9 +86,9 @@ Only while they are below their floor. The controller stops the load there, but 
 and wear until the sun lifts them. Switch off Sandbox › Off-Grid › Deep discharge damages the bank to stop the wear.
 
 **What is equalising?**
-A slow charge that brings back a worn crate or Battery Bank, about 2% health an hour, using only spare sun once the
-bank is full. Right-click the controller, **Off-Grid › Start an equalisation charge**. The option only shows when there
-is health to recover; sealed cabinets never need it.
+A slow charge that brings back a worn crate or Battery Bank, about 2% health an hour. Spare sun pays for it once the
+bank is full, and a running backup generator pays the rest. Right-click the controller, **Off-Grid › Start an
+equalisation charge**. The option only shows when there is health to recover; sealed cabinets never need it.
 
 **Does it do anything before the power goes out?**
 The panels charge the batteries. While the town grid still has power, the appliances it runs cost the batteries
@@ -160,10 +160,13 @@ Hover over it: the tooltip says what is in the way. Turn the generator off, disc
 also needs Electrical 3 or Magazine: How to Use Generators, and a screwdriver.
 
 **Does it work with other mods?**
-Yes. Error Magnifier, Water Pipes and LG Extended Electricity have extra support. Better Generator Info needs none: the
-controller is a real generator, so its overlay can include a running one. A backup generator is not a generator to
-other mods: their generator features and overlays do not see it. See the
-[README](https://github.com/turret001/OffGrid#optional-mod-support).
+Yes. Error Magnifier, Water Pipes, LG Extended Electricity, Project Viewpoint, Place Anywhere, GridInventory, Knox Power
+and the Onan 12.5JC GenSet have extra support. Better Generator Info needs none: the controller is a real generator, so
+its overlay can include a running one. A backup generator is not a generator to other mods: their generator features
+and overlays do not see it. See the [README](https://github.com/turret001/OffGrid#optional-mod-support).
+
+**Can the Onan genset be a backup?**
+Yes, the Onan 12.5JC from the Onan 12.5JC GenSet mod. See [Backup generators](Backup-generators#the-onan-125jc).
 
 **How do I report a bug?**
 See [Troubleshooting](Troubleshooting#reporting-a-bug).
