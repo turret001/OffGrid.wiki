@@ -95,8 +95,8 @@ The panels charge the batteries. While the town grid still has power, the applia
 nothing. A structure you built is never on the grid, so what runs there draws on the batteries from the start.
 
 **What uses the most power?**
-A dryer (1800 W), a stove (1400 W) and a washer-dryer (1200 W); a microwave draws 900 W. Fridges, freezers and fuel
-pumps with fuel in them draw day and night.
+A dryer (1800 W), a stove (1400 W) and a washer-dryer (1200 W); a microwave draws 900 W. Fridges and freezers draw
+day and night. A fuel pump stand draws 50 W, and 500 W while someone takes fuel.
 See [What uses your power](What-uses-your-power).
 
 **Can two controllers share a house?**
@@ -160,8 +160,8 @@ Hover over it: the tooltip says what is in the way. Turn the generator off, disc
 also needs Electrical 3 or Magazine: How to Use Generators, and a screwdriver.
 
 **Does it work with other mods?**
-Yes. Error Magnifier, Water Pipes, LG Extended Electricity, Project Viewpoint, Place Anywhere, GridInventory, Knox Power
-and the Onan 12.5JC GenSet have extra support. Better Generator Info needs none: the controller is a real generator, so
+Yes. Error Magnifier, Water Pipes, LG Extended Electricity, Project Viewpoint, Place Anywhere, GridInventory,
+NeatUI - Grid Inventory, Knox Power, BADLANDS Power and the Onan 12.5JC GenSet have extra support. Better Generator Info needs none: the controller is a real generator, so
 its overlay can include a running one. A backup generator is not a generator to other mods: their generator features
 and overlays do not see it. See the [README](https://github.com/turret001/OffGrid#optional-mod-support).
 

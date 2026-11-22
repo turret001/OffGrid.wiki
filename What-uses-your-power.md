@@ -3,7 +3,8 @@
 A running controller powers **everything within 20 tiles**, and every building you wire, and pays for all of it: your
 house, the shed, and the neighbours' house too.
 
-- **Fridges, freezers and fuel pumps always draw**: compressors day and night, and a pump whenever it holds fuel.
+- **Fridges, freezers and fuel pumps always draw**: compressors day and night. A fuel pump stand draws 50 W, and
+  500 W while someone takes fuel.
 - **Everything else counts only while it is switched on**: lights, stoves, TVs, radios, washers, dryers.
 - See the list on **System monitor › LOADS**.
 - Two controllers that reach the same fridge both pay for it, like two petrol generators.
@@ -20,12 +21,13 @@ house, the shed, and the neighbours' house too.
 | Home fridge (always) | 200 W |
 | Freezer (always) | 150 W |
 | Cooled shop shelves (always) | 120 W |
-| Fuel pump with fuel in it (always) | 500 W |
+| Fuel pump stand with fuel in it (always) | 50 W |
 | Radio | 22 W |
 | Light, switched on | 55 W |
 | TV | 95 W |
 | Battery charger | 250 W |
 | Washer | 480 W |
+| Fuel pump, while someone takes fuel | 500 W |
 | Toaster | 800 W |
 | Microwave | 900 W |
 | Coffee maker | 1000 W |
