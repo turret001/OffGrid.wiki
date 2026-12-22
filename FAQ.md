@@ -24,6 +24,13 @@ screwdriver and pliers.
 Yes. Yard rigs and barn stock also turn up in places you already explored, the next time someone goes near.
 Player bases are skipped. Loot in containers only appears in places nobody has been near yet.
 
+**How do I put up a panel I'm holding?**
+Right-click it in your inventory and pick **Install furniture**, or use the furniture button on the left of the screen.
+
+**How do I get a panel out of a van?**
+Right-click it in the van's storage and pick **Grab**. It goes into both hands, even when you are carrying a lot. You
+can't do it while sitting in the van.
+
 ## Wiring
 
 **How do I connect panels, batteries and the controller?**

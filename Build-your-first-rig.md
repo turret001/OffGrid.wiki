@@ -6,7 +6,8 @@ for building the parts.
 ## 1. Place the parts
 
 Put down a **Charge Controller**, one or more **Solar Arrays** and a **Battery Bank**, the same way you place
-furniture. Arrays need open sky: outdoors, not under a roof. Facing south gives the most power.
+furniture: right-click the part in your inventory, pick **Install furniture** and click where it goes. That works for
+a part in your hands too. Arrays need open sky: outdoors, not under a roof. Facing south gives the most power.
 
 The **Battery Bank** is the opposite: keep it inside. Cold batteries hold less, and a rack in a room stays a lot
 warmer than one in the yard. It makes no difference in summer and a large one in winter. See
